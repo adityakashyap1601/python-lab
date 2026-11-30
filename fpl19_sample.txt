@@ -1,0 +1,32 @@
+Sample 1
+Input:
+5
+10 20 30 40 50
+Output:
+Maximum: 50
+Minimum: 10
+Mean: 30.00
+Odd index elements: [20, 40]
+After adding 5: [15, 25, 35, 45, 55]
+
+Sample 2
+Input:
+6
+-5 0 3 -2 8 4
+Output:
+Maximum: 8
+Minimum: -5
+Mean: 1.33
+Odd index elements: [0, -2, 4]
+After adding 5: [0, 5, 8, 3, 13, 9]
+
+Sample 3
+Input:
+4
+7 7 2 9
+Output:
+Maximum: 9
+Minimum: 2
+Mean: 6.25
+Odd index elements: [7, 9]
+After adding 5: [12, 12, 7, 14]
